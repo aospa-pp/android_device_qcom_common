@@ -187,6 +187,14 @@ PRODUCT_PACKAGES += \
 PRODUCT_VENDOR_PROPERTIES += \
     ro.soc.manufacturer=QTI
 
+# Memory Management Daemon: let mmd manage zram recompression.
+# zram itself is set up by init.kernel.post_boot-memory.sh, so mmd_setup
+# takes the "already on" path and just enables the daemon. Needs a kernel
+# with CONFIG_ZRAM_MULTI_COMP.
+PRODUCT_PRODUCT_PROPERTIES += \
+    mmd.zram.enabled=true \
+    mmd.zram.recompression.enabled=true
+
 # System Enable QCOM enhanced feature
 PRODUCT_SYSTEM_PROPERTIES += \
     ro.vendor.qti.va_aosp.support=1
