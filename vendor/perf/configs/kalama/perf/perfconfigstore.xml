@@ -66,6 +66,8 @@ ________________________________________________________________________________
                 <Prop Name="ro.lmk.nstrat_psi_complete_ms" Value="70" />
                 <Prop Name="ro.lmk.psi_scrit_complete_stall_ms" Value="400" />
                 <Prop Name="ro.lmk.nstrat_wmark_boost_factor" Value="4" />
+                <Prop Name="ro.vendor.perf.qti_bg_manager.enable" Value="true" />
+                <Prop Name="ro.vendor.perf.qti_bg_manager.enable_app_keepalive_manager" Value="true" />
                 <Prop Name="vendor.perf.gestureflingboost.enable" Value="true" />
                 <Prop Name="ro.vendor.qti.sys.fw.bg_apps_limit" Value="96" />
                 <Prop Name="ro.vendor.at_library" Value="libqti-at.so" />
