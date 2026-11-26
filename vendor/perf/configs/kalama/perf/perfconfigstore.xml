@@ -70,6 +70,10 @@ ________________________________________________________________________________
                 <Prop Name="ro.lmk.filecache_min_kb" Value="300000" />
                 <Prop Name="ro.vendor.perf.qti_bg_manager.enable" Value="true" />
                 <Prop Name="ro.vendor.perf.qti_bg_manager.enable_app_keepalive_manager" Value="true" />
+                <Prop Name="ro.vendor.perf.qti_bg_manager.enable_idle_malloc_purge" Value="true" />
+                <Prop Name="ro.vendor.perf.qti_bg_manager.enable_ui_affinity_settings" Value="false" />
+                <Prop Name="ro.vendor.perf.qti_bg_manager.enable_package_level_freezer" Value="false" />
+                <Prop Name="ro.vendor.perf.qti_bg_manager.enable_restrict_auto_start" Value="false" />
                 <Prop Name="vendor.perf.gestureflingboost.enable" Value="true" />
                 <Prop Name="ro.vendor.qti.sys.fw.bg_apps_limit" Value="96" />
                 <Prop Name="ro.vendor.at_library" Value="libqti-at.so" />
